@@ -1,0 +1,10 @@
+# Ignore heavy data files
+*.csv
+*.pkl
+*.zip
+
+# Ignore system and IDE files
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+catboost_info/
